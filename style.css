@@ -10,7 +10,7 @@ body {
 
 .container {
   border: 4px solid #777;
-  height: 80vh;
+  height: 70vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -24,11 +24,11 @@ body {
   border-radius: .5em;
 }
 
-.box-animate {
-  animation: slide-in-top 0.5s both;
+.animate {
+  animation: slide-in 0.7s both;
 }
 
-@keyframes slide-in-top {
+@keyframes slide-in {
   0% {
     transform: translateY(-1000px);
   }

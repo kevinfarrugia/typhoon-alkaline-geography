@@ -1,10 +1,12 @@
 let btn = document.querySelector(".btn");
 let item = document.querySelector(".box");
 
-btn.onclick = function() {
-  if (item.className === "box-animate") {
-    item.classList.remove("box-animate");
-  } else {
-    item.classList.add("box-animate");
-  }
-};
+btn.addEventListener('click', (e) => {
+    item.classList.toggle('animate');
+    item.addEventListener('animationend', animationEndCallback);
+});
+
+let animationEndCallback = (e) => {
+    item.removeEventListener('animationend', animationEndCallback);
+    item.classList.remove('animate');
+}
