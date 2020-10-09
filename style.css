@@ -10,6 +10,10 @@ body {
 
 .container {
   border: 4px solid #777;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .box {
