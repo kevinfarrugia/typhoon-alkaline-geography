@@ -25,14 +25,14 @@ body {
 }
 
 .animate {
-  animation: slide-in 0.7s both;
+  animation: rotate 0.7s ease-in-out both;
 }
 
-@keyframes slide-in {
+@keyframes rotate {
   0% {
-    transform: translateY(-1000px);
+    transform: rotate(0);
   }
   100% {
-    transform: translateY(0);
+    transform: rotate(360deg);
   }
 }
